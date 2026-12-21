@@ -2,7 +2,7 @@
 
 > [@dllcnx](https://github.com/dllcnx) 的 GitHub 星标索引 · 按主题互斥分类 · 共 **707** 个项目
 >
-> 生成时间：2026-12-14 · 语言分布：JavaScript 260 · TypeScript 173 · 未知 39 · Python 34 · Shell 30 · HTML 26 · Go 20 · Java 20
+> 生成时间：2026-12-21 · 语言分布：JavaScript 259 · TypeScript 173 · 未知 39 · Python 34 · Shell 30 · HTML 26 · Go 20 · Java 20
 
 原先用 GitHub Lists 分成 14 类，边界重叠比较明显：`⭐️前端`（113）和 `优秀案例与 DEMO`（103）几乎把组件库、框架、案例混在一起；Cesium 地理项目散落在前端里；新加星的 AI 仓库也没有全部进 AI 列表。这份索引按**主题优先、一条项目只进一类**重新整理，并保留和旧 List 的对应关系，方便你之后改 GitHub Lists。
 
@@ -67,21 +67,21 @@
 
 从星标里抽出的高频底座，方便日常翻找。完整分类见下方。
 
-- [react/react](https://github.com/react/react) — The library for web and native user interfaces. `JavaScript` ★252.6k
-- [vercel/next.js](https://github.com/vercel/next.js) — The React Framework `JavaScript` ★144k
-- [sveltejs/svelte](https://github.com/sveltejs/svelte) — web development for the rest of us `JavaScript` ★90.2k
+- [react/react](https://github.com/react/react) — The library for web and native user interfaces. `JavaScript` ★251.5k
+- [vercel/next.js](https://github.com/vercel/next.js) — The React Framework `JavaScript` ★144.1k
+- [sveltejs/svelte](https://github.com/sveltejs/svelte) — web development for the rest of us `JavaScript` ★90.3k
 - [angular/angular](https://github.com/angular/angular) — Deliver web apps with confidence 🚀 `TypeScript` ★101.6k
 - [nuxt/nuxt](https://github.com/nuxt/nuxt) — The full-stack Vue framework. `TypeScript` ★61.1k
 - [vitejs/vite](https://github.com/vitejs/vite) — Next generation frontend tooling. It's fast! `TypeScript` ★84.6k
 - [webpack/webpack](https://github.com/webpack/webpack) — A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the applic… `JavaScript` ★66k
-- [nodejs/node](https://github.com/nodejs/node) — Node.js JavaScript runtime ✨🐢🚀✨ `JavaScript` ★123.7k
+- [nodejs/node](https://github.com/nodejs/node) — Node.js JavaScript runtime ✨🐢🚀✨ `JavaScript` ★122.7k
 - [CesiumGS/cesium](https://github.com/CesiumGS/cesium) — An open-source JavaScript library for world-class 3D globes and maps :earth_americas: `JavaScript` ★16.1k
-- [apache/echarts](https://github.com/apache/echarts) — Apache ECharts is a powerful, interactive charting and data visualization library for browser `TypeScript` ★67.9k
-- [mrdoob/three.js](https://github.com/mrdoob/three.js) — JavaScript 3D Library. `JavaScript` ★121.2k
+- [apache/echarts](https://github.com/apache/echarts) — Apache ECharts is a powerful, interactive charting and data visualization library for browser `TypeScript` ★68k
+- [mrdoob/three.js](https://github.com/mrdoob/three.js) — JavaScript 3D Library. `JavaScript` ★121.9k
 - [element-plus/element-plus](https://github.com/element-plus/element-plus) — 🎉 A Vue.js 3 UI Library made by Element team `TypeScript` ★27.9k
-- [nestjs/nest](https://github.com/nestjs/nest) — A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀 `TypeScript` ★77.2k
-- [openclaw/openclaw](https://github.com/openclaw/openclaw) — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 `TypeScript` ★396.2k
-- [XTLS/Xray-core](https://github.com/XTLS/Xray-core) — Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses. `Go` ★43.5k
+- [nestjs/nest](https://github.com/nestjs/nest) — A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀 `TypeScript` ★77.3k
+- [openclaw/openclaw](https://github.com/openclaw/openclaw) — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 `TypeScript` ★396.6k
+- [XTLS/Xray-core](https://github.com/XTLS/Xray-core) — Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses. `Go` ★43.6k
 
 ## 和旧 GitHub Lists 的对应
 
@@ -110,42 +110,42 @@ GitHub Lists 无法用当前仓库权限改写。你可以按上表在 [Stars Li
 
 ### Agent、Skills 与 Claude Code
 
-- [morluto/rea](https://github.com/morluto/rea) — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https… `TypeScript` ★499.4k
-- [openclaw/openclaw](https://github.com/openclaw/openclaw) — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 `TypeScript` ★396.2k
-- [mattpocock/skills](https://github.com/mattpocock/skills) — Skills for Real Engineers. Straight from my .agents directory. `Shell` ★347.1k
-- [obra/superpowers](https://github.com/obra/superpowers) — An agentic skills framework & software development methodology that works. `Shell` ★337.8k
-- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) — DeepSeek Harness: Everything is a Plugin. `TypeScript` ★295k
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — The agent that grows with you `Python` ★272.2k
-- [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) — A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls. `—` ★241.2k
-- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own … `Python` ★188.5k
-- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. `Python` ★163.7k
-- [farion1231/cc-switch](https://github.com/farion1231/cc-switch) — A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io `Rust` ★161.2k
-- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) — Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages `JavaScript` ★129.3k
-- [pbakaus/impeccable](https://github.com/pbakaus/impeccable) — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. `Rust` ★126.5k
-- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) — Production-grade engineering skills for AI coding agents. `JavaScript` ★124.7k
-- [tt-a1i/archify](https://github.com/tt-a1i/archify) — Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video an… `JavaScript` ★110.2k
-- [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) — 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://… `Python` ★109.4k
-- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write … `TypeScript` ★103.7k
-- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) — ~11.8B free tokens a month. 505 providers, 76 with free access. 297 free models. One OpenAI-compatible endpoint. Smart routing, quota-awa… `TypeScript` ★94.1k
-- [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) — 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 `Python` ★89.9k
+- [morluto/rea](https://github.com/morluto/rea) — Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https… `TypeScript` ★506.2k
+- [openclaw/openclaw](https://github.com/openclaw/openclaw) — The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 `TypeScript` ★396.6k
+- [mattpocock/skills](https://github.com/mattpocock/skills) — Skills for Real Engineers. Straight from my .agents directory. `Shell` ★354.2k
+- [obra/superpowers](https://github.com/obra/superpowers) — An agentic skills framework & software development methodology that works. `Shell` ★341.5k
+- [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) — DeepSeek Harness: Everything is a Plugin. `TypeScript` ★298.2k
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — The agent that grows with you `Python` ★275k
+- [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) — A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls. `—` ★242.3k
+- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own … `Python` ★188.7k
+- [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms. `Python` ★166.3k
+- [farion1231/cc-switch](https://github.com/farion1231/cc-switch) — A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io `Rust` ★162.9k
+- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) — Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages `JavaScript` ★131.9k
+- [pbakaus/impeccable](https://github.com/pbakaus/impeccable) — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. `Rust` ★129k
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) — Production-grade engineering skills for AI coding agents. `JavaScript` ★126k
+- [tt-a1i/archify](https://github.com/tt-a1i/archify) — Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video an… `JavaScript` ★112.9k
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) — Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write … `TypeScript` ★111.3k
+- [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) — 🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://… `Python` ★110.1k
+- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) — ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-awa… `TypeScript` ★95.3k
+- [datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents) — 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 `Python` ★90.4k
 - [ChatGPTNextWeb/NextChat](https://github.com/ChatGPTNextWeb/NextChat) — ✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top mod… `TypeScript` ★89k
-- [666ghj/MiroFish](https://github.com/666ghj/MiroFish) — A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物 `Python` ★88.2k
-- [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) — The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sou… `Python` ★84.4k
-- [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) — Learn AI Engineering! Learn it. Build it. Ship it for others. `Python` ★83.2k
-- [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained H… `HTML` ★82.1k
-- [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) — Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilo… `TypeScript` ★80.2k
-- [upstash/context7](https://github.com/upstash/context7) — Context7 Platform -- Up-to-date docs for AI agents `TypeScript` ★66.4k
-- [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use … `Python` ★60.5k
-- [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, pre… `Go` ★59.4k
-- [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) — Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. `Shell` ★58.8k
-- [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) — A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate va… `Python` ★48k
-- [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) — Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain boots… `PowerShell` ★46.3k
-- [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) — Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents. `Python` ★40.3k
+- [666ghj/MiroFish](https://github.com/666ghj/MiroFish) — A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物 `Python` ★88.5k
+- [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) — The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sou… `Python` ★86.3k
+- [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) — Learn AI Engineering! Learn it. Build it. Ship it for others. `Python` ★83.8k
+- [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) — Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained H… `HTML` ★83.3k
+- [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) — Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilo… `TypeScript` ★80.6k
+- [upstash/context7](https://github.com/upstash/context7) — Context7 Platform -- Up-to-date docs for AI agents `TypeScript` ★66.8k
+- [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) — Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use … `Python` ★61.2k
+- [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, pre… `Go` ★59.7k
+- [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) — Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. `Shell` ★59.5k
+- [luongnv89/claude-howto](https://github.com/luongnv89/claude-howto) — A visual, example-driven guide to Claude Code — from basic concepts to advanced agents, with copy-paste templates that bring immediate va… `Python` ★48.1k
+- [zhaoxuya520/reverse-skill](https://github.com/zhaoxuya520/reverse-skill) — Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain boots… `PowerShell` ★46.7k
+- [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) — Turn books and documents into structured, on-demand Agent Skills — ready to study, reference, and apply knowledge across AI agents. `Python` ★40.7k
 - [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) — Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code. `TypeScript` ★37.6k
-- [phuryn/pm-skills](https://github.com/phuryn/pm-skills) — PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth. `—` ★28.8k
-- [liyupi/ai-guide](https://github.com/liyupi/ai-guide) — 程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Sk… `JavaScript` ★22.9k
-- [YishenTu/claudian](https://github.com/YishenTu/claudian) — An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault. `TypeScript` ★16.3k
-- [javaht/claude-desktop-zh-cn](https://github.com/javaht/claude-desktop-zh-cn) — Claude Desktop Chinese Patch (macOS & Windows & Linux) `PowerShell` ★9.2k
+- [phuryn/pm-skills](https://github.com/phuryn/pm-skills) — PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth. `—` ★28.9k
+- [liyupi/ai-guide](https://github.com/liyupi/ai-guide) — 程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Sk… `JavaScript` ★23.1k
+- [YishenTu/claudian](https://github.com/YishenTu/claudian) — An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault. `TypeScript` ★16.4k
+- [javaht/claude-desktop-zh-cn](https://github.com/javaht/claude-desktop-zh-cn) — Claude Desktop Chinese Patch (macOS & Windows & Linux) `PowerShell` ★9.4k
 - [lencx/Noi](https://github.com/lencx/Noi) — 🚀 Less chaos. More flow. `TypeScript` ★9.1k
 - [vitali87/code-graph-rag](https://github.com/vitali87/code-graph-rag) — The ultimate RAG for your monorepo. Query, understand, and edit multi-language codebases with the power of AI and knowledge graphs `Python` ★5.5k
 - [liuup/claude-code-analysis](https://github.com/liuup/claude-code-analysis) — 🤖 The analysis of Claude Code `TypeScript` ★4.1k
@@ -155,17 +155,17 @@ GitHub Lists 无法用当前仓库权限改写。你可以按上表在 [Stars Li
 - [xai-org/grok-1](https://github.com/xai-org/grok-1) — Grok open release `Python` ★52.3k
 - [TencentARC/GFPGAN](https://github.com/TencentARC/GFPGAN) — GFPGAN aims at developing Practical Algorithms for Real-world Face Restoration. `Python` ★37.7k
 - [nagadomi/waifu2x](https://github.com/nagadomi/waifu2x) — Image Super-Resolution for Anime-Style Art `Lua` ★28.2k
-- [jundot/omlx](https://github.com/jundot/omlx) — LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar `Python` ★25.7k
+- [jundot/omlx](https://github.com/jundot/omlx) — LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar `Python` ★26.1k
 - [liguodongiot/llm-action](https://github.com/liguodongiot/llm-action) — 本项目旨在分享大模型相关技术原理以及实战经验（大模型工程化、大模型应用落地） `HTML` ★25.3k
-- [advimman/lama](https://github.com/advimman/lama) — 🦙  LaMa Image Inpainting, Resolution-robust Large Mask Inpainting with Fourier Convolutions, WACV 2022 `Jupyter Notebook` ★10.4k
+- [advimman/lama](https://github.com/advimman/lama) — 🦙  LaMa Image Inpainting, Resolution-robust Large Mask Inpainting with Fourier Convolutions, WACV 2022 `Jupyter Notebook` ★10.5k
 - [Michael-A-Kuykendall/shimmy](https://github.com/Michael-A-Kuykendall/shimmy) — ⚡ Pure-Rust WebGPU inference engine — OpenAI-API compatible, GGUF native, runs on any GPU. No Python. No llama.cpp. Single binary. `Rust` ★6.1k
 - [Comfy-Org/workflow_templates](https://github.com/Comfy-Org/workflow_templates) — ComfyUI template workflows `TypeScript` ★1.6k
 
 ### 应用、教程与资源
 
-- [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) — An AI prompt optimizer for writing better prompts and getting better AI results. `TypeScript` ★43.7k
+- [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) — An AI prompt optimizer for writing better prompts and getting better AI results. `TypeScript` ★43.9k
 - [instantX-research/InstantID](https://github.com/instantX-research/InstantID) — InstantID: Zero-shot Identity-Preserving Generation in Seconds 🔥 `Python` ★12k
-- [JefferyHcool/BiliNote](https://github.com/JefferyHcool/BiliNote) — AI 视频笔记生成工具 让 AI 为你的视频做笔记 `Python` ★7.9k
+- [JefferyHcool/BiliNote](https://github.com/JefferyHcool/BiliNote) — AI 视频笔记生成工具 让 AI 为你的视频做笔记 `Python` ★8k
 - [husky-dot/xiaozhi](https://github.com/husky-dot/xiaozhi) — 暂无简介 `—` ★5.2k
 
 ## 🌍 测绘地理与三维可视化
@@ -181,13 +181,13 @@ Cesium、Mapbox、GIS 引擎、三维地球、气象海洋与地理数据。对�
 - [zouyaoji/vue-cesium](https://github.com/zouyaoji/vue-cesium) — 🎉 Vue 3.x components for CesiumJS. `HTML` ★1.9k
 - [tingyuxuan2302/cesium-vue3-vite](https://github.com/tingyuxuan2302/cesium-vue3-vite) — 项目基于 vue3 + vite + cesium，已实现常见三维动画场，欢迎有兴趣的同学加入共建~ `JavaScript` ★945
 - [zhangti0708/cesium-examples](https://github.com/zhangti0708/cesium-examples) — 学习cesium的demo示例,含基础的三维功能，空间分析，视域分析，测控分析等示例功能。但功能不完整可以借鉴一部分，部分缺失的代码在csdn上。后面将功能重构封装拓展作为一个单独插件来使用。开源地址: https://github.com/zhangti0708/cesi… `JavaScript` ★672
-- [hujiulin/CesiumJS-tutorial](https://github.com/hujiulin/CesiumJS-tutorial) — CesiumJS中文基础教程 http://cesiumcn.org/ | http://cesium.coinidea.com/ `HTML` ★603
-- [MikesWei/CesiumVectorTile](https://github.com/MikesWei/CesiumVectorTile) — Cesium VectorTileImageryProvider支持小数据量的geojson、shape文件 矢量 动态切片，实现贴地 `JavaScript` ★450
+- [hujiulin/CesiumJS-tutorial](https://github.com/hujiulin/CesiumJS-tutorial) — CesiumJS中文基础教程 http://cesiumcn.org/ | http://cesium.coinidea.com/ `HTML` ★602
+- [MikesWei/CesiumVectorTile](https://github.com/MikesWei/CesiumVectorTile) — Cesium VectorTileImageryProvider支持小数据量的geojson、shape文件 矢量 动态切片，实现贴地 `JavaScript` ★449
 - [AnalyticalGraphicsInc/czml-writer](https://github.com/AnalyticalGraphicsInc/czml-writer) — A library for writing CZML content for use with Cesium. `Java` ★427
 - [hongfaqiu/cesium-extends](https://github.com/hongfaqiu/cesium-extends) — CesiumJS 的扩展库，提供事件订阅、大数据geojson加载、geojson样式、tooltip、popup、缩放控制、绘图工具、测量工具、双屏联动、指南针、热力图等功能 `TypeScript` ★376
 - [nshen/vite-plugin-cesium](https://github.com/nshen/vite-plugin-cesium) — ⚡ Vite plugin for Cesium `TypeScript` ★280
-- [zhangti0708/cesium-city3d](https://github.com/zhangti0708/cesium-city3d) — 基于超图+原生cesium api的城市可视化，城市模拟仿真。后续再加一些分析场景进来。场景二：http://zhangticcc.gitee.io/city3d/city2.html 场景三：http://zhangticcc.gitee.io/city3d/city3.… `JavaScript` ★229
-- [xuzhusheng/gltf-to-3d-tiles](https://github.com/xuzhusheng/gltf-to-3d-tiles) — Convert glTF model to Glb, b3dm and 3D tiles format. `Python` ★194
+- [zhangti0708/cesium-city3d](https://github.com/zhangti0708/cesium-city3d) — 基于超图+原生cesium api的城市可视化，城市模拟仿真。后续再加一些分析场景进来。场景二：http://zhangticcc.gitee.io/city3d/city2.html 场景三：http://zhangticcc.gitee.io/city3d/city3.… `JavaScript` ★228
+- [xuzhusheng/gltf-to-3d-tiles](https://github.com/xuzhusheng/gltf-to-3d-tiles) — Convert glTF model to Glb, b3dm and 3D tiles format. `Python` ★195
 - [lyqh-ctx/cesiumTx](https://github.com/lyqh-ctx/cesiumTx) — Cesium官方示例-整理 `JavaScript` ★155
 - [Geosophon/Go-Cesium-View](https://github.com/Geosophon/Go-Cesium-View) — 专门为Cesium打造的低代码可视化平台，提供了企业级支持，已被众多GIS公司采用。 `Vue` ★153
 - [zhangti0708/cesium-measure](https://github.com/zhangti0708/cesium-measure) — 基于cesium的基础三维量测插件 `JavaScript` ★143
@@ -195,8 +195,8 @@ Cesium、Mapbox、GIS 引擎、三维地球、气象海洋与地理数据。对�
 - [hongfaqiu/TIFFImageryProvider](https://github.com/hongfaqiu/TIFFImageryProvider) — Load GeoTIFF/COG(Cloud optimized GeoTIFF) on Cesium `TypeScript` ★120
 - [jiawanlong/ThreeJs-Examples](https://github.com/jiawanlong/ThreeJs-Examples) — Threejs 2024年最新demos集合，100多个原生示例集合：Mesh、模型、相机、光线、后处理、GUI、运动、三维地球、空间分析、和cesium、闪电、雨雪雾、天空盒、粒子、物理、音频、vr、vr-card、vr-video `JavaScript` ★111
 - [mesh-3d/cesium-vectortile-gl](https://github.com/mesh-3d/cesium-vectortile-gl) — CesiumJS 矢量瓦片渲染库。原生 Primitive 实现，支持 MLT/MVT/PBF 与 GeoJSON，兼容 MapLibre 样式规范，可渲染线/面/文字，支持虚线、贴地、合批优化与 GPU 剔除。Apache 2.0 开源，欢迎共建！（ QQ交流群 1064… `JavaScript` ★108
-- [hongfaqiu/MVTImageryProvider](https://github.com/hongfaqiu/MVTImageryProvider) — Mapbox vector tiles(pbf) visulization on cesium `TypeScript` ★99
 - [cesium-plugin/cesium-navigation-es6](https://github.com/cesium-plugin/cesium-navigation-es6) — 暂无简介 `JavaScript` ★98
+- [hongfaqiu/MVTImageryProvider](https://github.com/hongfaqiu/MVTImageryProvider) — Mapbox vector tiles(pbf) visulization on cesium `TypeScript` ★98
 - [zhangti0708/cesium-viewshed](https://github.com/zhangti0708/cesium-viewshed) — 基于Cesium的可视域分析插件，没有修改源码版引入即可使用 `HTML` ★72
 - [zhangti0708/new-CesiumGraph](https://github.com/zhangti0708/new-CesiumGraph) — 对相控雷达改进升级到当前最新版本1.72 `JavaScript` ★56
 - [OpenCesium/Cesium-Skills](https://github.com/OpenCesium/Cesium-Skills) — 基于 CesiumJS 1.142 的原生 Cesium Agent Skill（Cursor / Codex / Claude）。含约 185 个 JS 示例与材质脚本，覆盖地形、3D Tiles、特效等；仅 md/js，无 HTML。复制到 .cursor/skills… `HTML` ★53
@@ -213,7 +213,7 @@ Cesium、Mapbox、GIS 引擎、三维地球、气象海洋与地理数据。对�
 - [Turfjs/turf](https://github.com/Turfjs/turf) — A modular geospatial engine written in JavaScript and TypeScript `TypeScript` ★10.6k
 - [maplibre/maputnik](https://github.com/maplibre/maputnik) — An open source visual editor for the 'MapLibre Style Specification' `TypeScript` ★2.7k
 - [mapbox/mapbox-gl-draw](https://github.com/mapbox/mapbox-gl-draw) — Draw tools for mapbox-gl-js `JavaScript` ★1.1k
-- [jscastro76/threebox](https://github.com/jscastro76/threebox) — A Three.js plugin for Mapbox GL JS, with support for animations and advanced 3D rendering. `JavaScript` ★692
+- [jscastro76/threebox](https://github.com/jscastro76/threebox) — A Three.js plugin for Mapbox GL JS, with support for animations and advanced 3D rendering. `JavaScript` ★691
 - [mapbox/storytelling](https://github.com/mapbox/storytelling) — Storytelling with maps template `HTML` ★681
 - [lzxue/echartsLayer](https://github.com/lzxue/echartsLayer) — mapboxGL echartLayer `JavaScript` ★175
 - [mapbox/mapbox-gl-compare](https://github.com/mapbox/mapbox-gl-compare) — Swipe and sync between two maps `JavaScript` ★152
@@ -242,20 +242,20 @@ Cesium、Mapbox、GIS 引擎、三维地球、气象海洋与地理数据。对�
 
 ### 内核、客户端与面板
 
-- [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) — A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience `TypeScript` ★164.5k
-- [2dust/v2rayN](https://github.com/2dust/v2rayN) — A GUI client for Windows, Linux and macOS, support Xray and sing-box and others `C#` ★122.8k
-- [2dust/v2rayNG](https://github.com/2dust/v2rayNG) — A V2Ray client for Android, support Xray core and v2fly core `Kotlin` ★67.7k
-- [bannedbook/fanqiang](https://github.com/bannedbook/fanqiang) — 翻墙-科学上网 `Kotlin` ★59.1k
-- [freefq/free](https://github.com/freefq/free) — 翻墙、免费翻墙、免费科学上网、免费节点、免费梯子、免费ss/v2ray/trojan节点、蓝灯、谷歌商店、翻墙梯子 `—` ★43.9k
-- [XTLS/Xray-core](https://github.com/XTLS/Xray-core) — Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses. `Go` ★43.5k
-- [MetaCubeX/mihomo](https://github.com/MetaCubeX/mihomo) — A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API. `Python` ★36.6k
+- [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev) — A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience `Rust` ★166.4k
+- [2dust/v2rayN](https://github.com/2dust/v2rayN) — A GUI client for Windows, Linux and macOS, support Xray and sing-box and others `C#` ★123.3k
+- [2dust/v2rayNG](https://github.com/2dust/v2rayNG) — A V2Ray client for Android, support Xray core and v2fly core `Kotlin` ★68.2k
+- [bannedbook/fanqiang](https://github.com/bannedbook/fanqiang) — 翻墙-科学上网 `Kotlin` ★59.4k
+- [freefq/free](https://github.com/freefq/free) — 翻墙、免费翻墙、免费科学上网、免费节点、免费梯子、免费ss/v2ray/trojan节点、蓝灯、谷歌商店、翻墙梯子 `—` ★44.1k
+- [XTLS/Xray-core](https://github.com/XTLS/Xray-core) — Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform for various uses. `Go` ★43.6k
+- [MetaCubeX/mihomo](https://github.com/MetaCubeX/mihomo) — A simple Python Pydantic model for Honkai: Star Rail parsed data from the Mihomo API. `Python` ★36.8k
 - [v2fly/v2ray-core](https://github.com/v2fly/v2ray-core) — A platform for building proxies to bypass network restrictions. `Go` ★34.9k
 - [zzzgydi/clash-verge](https://github.com/zzzgydi/clash-verge) — A Clash GUI based on tauri. Supports Windows, macOS and Linux. `TypeScript` ★21.8k
 - [trojan-gfw/trojan](https://github.com/trojan-gfw/trojan) — An unidentifiable mechanism that helps you bypass GFW. `C++` ★19.7k
-- [vaxilu/x-ui](https://github.com/vaxilu/x-ui) — 支持多协议多用户的 xray 面板 `JavaScript` ★19.1k
+- [vaxilu/x-ui](https://github.com/vaxilu/x-ui) — 支持管理多节点多协议多用户的 xray 面板 `TypeScript` ★19.1k
 - [Qv2ray/Qv2ray](https://github.com/Qv2ray/Qv2ray) — :star: Linux / Windows / macOS 跨平台 V2Ray 客户端 | 支持 VMess / VLESS / SSR / Trojan / Trojan-Go / NaiveProxy / HTTP / HTTPS / SOCKS5 | 使用 C++ … `C++` ★16.9k
 - [AUK9527/Are-u-ok](https://github.com/AUK9527/Are-u-ok) — 暂无简介 `—` ★14.5k
-- [juewuy/ShellCrash](https://github.com/juewuy/ShellCrash) — Run sing-box/mihomo as client in shell `Shell` ★13.7k
+- [juewuy/ShellCrash](https://github.com/juewuy/ShellCrash) — Run sing-box/mihomo as client in shell `Shell` ★13.8k
 - [FranzKafkaYu/x-ui](https://github.com/FranzKafkaYu/x-ui) — Lightweight Xray panel with multi-protocol and multi-user on the same port,supports English language and Telegram bot. Easy to use and ea… `JavaScript` ★8.4k
 - [p4gefau1t/trojan-go](https://github.com/p4gefau1t/trojan-go) — Go实现的Trojan代理，支持多路复用/路由功能/CDN中转/Shadowsocks混淆插件，多平台，无依赖。A Trojan proxy written in Go. An unidentifiable mechanism that helps you bypass G… `Go` ★8.4k
 - [Cenmrev/V2RayX](https://github.com/Cenmrev/V2RayX) — GUI for v2ray-core on macOS `Objective-C` ★7.6k
@@ -276,14 +276,14 @@ Cesium、Mapbox、GIS 引擎、三维地球、气象海洋与地理数据。对�
 - [tindy2013/subconverter](https://github.com/tindy2013/subconverter) — Utility to convert between various subscription format `C++` ★17.1k
 - [nelvko/clashctl](https://github.com/nelvko/clashctl) — 😼 优雅地使用基于 clash/mihomo 的代理环境 `Shell` ★15.3k
 - [Hackl0us/SS-Rule-Snippet](https://github.com/Hackl0us/SS-Rule-Snippet) — 搜集、整理、维护 Surge / Quantumult (X) / Shadowrocket / Surfboard / clash (Premium) 实用规则。 `JavaScript` ★11.2k
-- [ermaozi/get_subscribe](https://github.com/ermaozi/get_subscribe) — ✈️ 白嫖免费机场  / 免费VPN -> 自动获取免 clash/v2ray/trojan/sr/ssr 订阅链接，持续更新 | 科学上网 | 翻墙 `Python` ★9.7k
+- [ermaozi/get_subscribe](https://github.com/ermaozi/get_subscribe) — ✈️ 白嫖免费机场  / 免费VPN -> 自动获取免 clash/v2ray/trojan/sr/ssr 订阅链接，持续更新 | 科学上网 | 翻墙 `Python` ★9.8k
 - [wulabing/Xray_onekey](https://github.com/wulabing/Xray_onekey) — Xray 基于 Nginx 的 VLESS + XTLS 一键安装脚本 `Shell` ★9.3k
 - [proxysu/ProxySU](https://github.com/proxysu/ProxySU) — Xray,V2ray，Trojan，NaiveProxy, Trojan-Go, ShadowsocksR(SSR),Shadowsocks-libev及相关插件,MTProto+TLS 一键安装工具，windows下用（一键科学上网） `C#` ★5.7k
 - [trojanpanel/install-script](https://github.com/trojanpanel/install-script) — Trojan Panel installation script / Trojan Panel 一键安装脚本 `Shell` ★2k
 
 ### 软路由、OpenWrt 与优选 IP
 
-- [XIU2/CloudflareSpeedTest](https://github.com/XIU2/CloudflareSpeedTest) — 🌩「自选优选 IP」测试 Cloudflare CDN 延迟和速度，获取最快 IP ！当然也支持其他 CDN / 多个解析 IP 的网站 ~ `Go` ★30.6k
+- [XIU2/CloudflareSpeedTest](https://github.com/XIU2/CloudflareSpeedTest) — 🌩「自选优选 IP」测试 Cloudflare CDN 延迟和速度，获取最快 IP ！当然也支持其他 CDN / 多个解析 IP 的网站 ~ `Go` ★30.7k
 - [vernesong/OpenClash](https://github.com/vernesong/OpenClash) — A Clash Client For OpenWrt `JavaScript` ★28.6k
 - [mack-a/v2ray-agent](https://github.com/mack-a/v2ray-agent) — Xray、Tuic、hysteria2、sing-box 八合一一键脚本 `Shell` ★22.7k
 - [kiddin9/Kwrt](https://github.com/kiddin9/Kwrt) — openwrt 软路由固件 `Shell` ★9.2k
@@ -297,17 +297,17 @@ Cesium、Mapbox、GIS 引擎、三维地球、气象海洋与地理数据。对�
 
 ### 面试、算法与计算机基础
 
-- [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) — A complete computer science study plan to become a software engineer. `—` ★365.7k
+- [jwasham/coding-interview-university](https://github.com/jwasham/coding-interview-university) — A complete computer science study plan to become a software engineer. `—` ★365.9k
 - [trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) — 📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings `JavaScript` ★196.8k
 - [CyC2018/CS-Notes](https://github.com/CyC2018/CS-Notes) — :books: 技术面试必备基础知识、Leetcode、计算机操作系统、计算机网络、系统设计 `JavaScript` ★186.7k
-- [Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide) — Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发 `JavaScript` ★159.9k
-- [yangshun/tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook) — Curated coding interview preparation materials for busy software engineers `TypeScript` ★144k
-- [labuladong/fucking-algorithm](https://github.com/labuladong/fucking-algorithm) — Crack LeetCode, not only how, but also why. `Markdown` ★136.1k
-- [krahets/hello-algo](https://github.com/krahets/hello-algo) — 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现 `Python` ★133.3k
+- [Snailclimb/JavaGuide](https://github.com/Snailclimb/JavaGuide) — 后端+AI 全栈面试指南，覆盖Java、Go、计算机基础、数据库、分布式、高并发、系统设计、 AI 应用开发和 AI 编程。 `JavaScript` ★159.9k
+- [yangshun/tech-interview-handbook](https://github.com/yangshun/tech-interview-handbook) — Curated coding interview preparation materials for busy software engineers `TypeScript` ★144.1k
+- [labuladong/fucking-algorithm](https://github.com/labuladong/fucking-algorithm) — Crack LeetCode, not only how, but also why. `Markdown` ★136.2k
+- [krahets/hello-algo](https://github.com/krahets/hello-algo) — 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现 `Python` ★133.5k
 - [doocs/leetcode](https://github.com/doocs/leetcode) — 🔥LeetCode solutions in any programming language | 多种编程语言实现 LeetCode、《剑指 Offer（第 2 版）》、《程序员面试金典（第 6 版）》题解 `Java` ★36.8k
 - [TheAlgorithms/JavaScript](https://github.com/TheAlgorithms/JavaScript) — Algorithms and Data Structures implemented in JavaScript for beginners, following best practices. `JavaScript` ★34.3k
 - [sudheerj/javascript-interview-questions](https://github.com/sudheerj/javascript-interview-questions) — List of 1000 JavaScript Interview Questions `JavaScript` ★27.7k
-- [Dujltqzv/Some-Many-Books](https://github.com/Dujltqzv/Some-Many-Books) — 个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　… `—` ★27.3k
+- [Dujltqzv/Some-Many-Books](https://github.com/Dujltqzv/Some-Many-Books) — 个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　… `—` ★27.6k
 - [Advanced-Frontend/Daily-Interview-Question](https://github.com/Advanced-Frontend/Daily-Interview-Question) — 我是依扬（木易杨），公众号「高级前端进阶」作者，每天搞定一道前端大厂面试题，祝大家天天进步，一年后会看到不一样的自己。 `JavaScript` ★27.3k
 - [haizlin/fe-interview](https://github.com/haizlin/fe-interview) — 前端面试每日 3+1，以面试题来驱动学习，提倡每日学习与思考，每天进步一点！每天早上5点纯手工发布面试题（死磕自己，愉悦大家），6000+道前端面试题全面覆盖，HTML/CSS/JavaScript/Vue/React/Nodejs/TypeScript/ECMAScrit… `JavaScript` ★26.2k
 - [markyun/markyun](https://github.com/markyun/markyun) — 在Github的学习片段 `—` ★11.2k
@@ -321,18 +321,18 @@ Cesium、Mapbox、GIS 引擎、三维地球、气象海洋与地理数据。对�
 
 ### 前端教程与最佳实践
 
-- [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) — freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. `TypeScript` ★460.3k
-- [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) — Interactive roadmaps, guides and other educational content to help developers grow in their careers. `TypeScript` ★373.8k
+- [freeCodeCamp/freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp) — freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free. `TypeScript` ★460.4k
+- [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) — Interactive roadmaps, guides and other educational content to help developers grow in their careers. `TypeScript` ★374.2k
 - [airbnb/javascript](https://github.com/airbnb/javascript) — JavaScript Style Guide `JavaScript` ★148k
-- [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) — Coding articles to level up your development skills `JavaScript` ★129.7k
+- [Chalarangelo/30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) — Coding articles to level up your development skills `JavaScript` ★129.8k
 - [goldbergyoni/nodebestpractices](https://github.com/goldbergyoni/nodebestpractices) — ✅ The Node.js best practices list (July 2026) `Dockerfile` ★105.8k
 - [microsoft/Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners) — 24 Lessons, 12 Weeks, Get Started as a Web Developer `JavaScript` ★97.3k
 - [ryanmcdermott/clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript) — Clean Code concepts adapted for JavaScript `JavaScript` ★94.7k
-- [Asabeneh/30-Days-Of-Python](https://github.com/Asabeneh/30-Days-Of-Python) — The 30 Days of Python programming challenge is a step-by-step guide to learn the Python programming language in 30 days. This challenge m… `Python` ★80.7k
-- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) — 🗂 The essential checklist for modern web development, for humans and AI agents `MDX` ★75k
+- [Asabeneh/30-Days-Of-Python](https://github.com/Asabeneh/30-Days-Of-Python) — The 30 Days of Python programming challenge is a step-by-step guide to learn the Python programming language in 30 days. This challenge m… `Python` ★81.1k
+- [thedaviddias/Front-End-Checklist](https://github.com/thedaviddias/Front-End-Checklist) — 🗂 The essential checklist for modern web development, for humans and AI agents `MDX` ★75.1k
 - [leonardomso/33-js-concepts](https://github.com/leonardomso/33-js-concepts) — 📜 33 JavaScript concepts every developer should know. `JavaScript` ★66.5k
 - [scutan90/DeepLearning-500-questions](https://github.com/scutan90/DeepLearning-500-questions) — 深度学习500问，以问答形式对常用的概率知识、线性代数、机器学习、深度学习、计算机视觉等热点问题进行阐述，以帮助自己及有需要的读者。 全书分为18个章节，50余万字。由于水平有限，书中不妥之处恳请广大读者批评指正。   未完待续............ 如有意合作，联系sc… `JavaScript` ★57.7k
-- [firstcontributions/first-contributions](https://github.com/firstcontributions/first-contributions) — 🚀✨ Help beginners to contribute to open source projects `—` ★57.2k
+- [firstcontributions/first-contributions](https://github.com/firstcontributions/first-contributions) — 🚀✨ Help beginners to contribute to open source projects `—` ★57.3k
 - [Asabeneh/30-Days-Of-JavaScript](https://github.com/Asabeneh/30-Days-Of-JavaScript) — 30 days of JavaScript programming challenge is a step-by-step guide to learn JavaScript programming language in 30 days. This challenge m… `JavaScript` ★47.1k
 - [bradtraversy/50projects50days](https://github.com/bradtraversy/50projects50days) — 50+ mini web projects using HTML, CSS & JS `CSS` ★40.6k
 - [qianguyihao/Web](https://github.com/qianguyihao/Web) — 千古前端图文教程，超详细的前端入门到进阶知识库。从零开始学前端，做一名精致优雅的前端工程师。 `—` ★28.7k
@@ -347,7 +347,7 @@ Cesium、Mapbox、GIS 引擎、三维地球、气象海洋与地理数据。对�
 - [KieSun/all-of-frontend](https://github.com/KieSun/all-of-frontend) — 你想知道的前端内容都在这 `JavaScript` ★5.3k
 - [jonasschmedtmann/ultimate-react-course](https://github.com/jonasschmedtmann/ultimate-react-course) — Starter files, final projects, and FAQ for my Ultimate React course `JavaScript` ★4.5k
 - [mgechev/angular-performance-checklist](https://github.com/mgechev/angular-performance-checklist) — ⚡ Cheatsheet for developing lightning fast progressive Angular applications `—` ★4.1k
-- [john-smilga/node-express-course](https://github.com/john-smilga/node-express-course) — 暂无简介 `JavaScript` ★3.9k
+- [john-smilga/node-express-course](https://github.com/john-smilga/node-express-course) — Learn Node.js and Express by building APIs: login, file uploads, email, payments and a full e-commerce API. `JavaScript` ★3.9k
 - [alienzhou/frontend-tech-list](https://github.com/alienzhou/frontend-tech-list) — 📝 Frontend Tech List for Developers 💡 `HTML` ★3.6k
 - [wangdoc/typescript-tutorial](https://github.com/wangdoc/typescript-tutorial) — TypeScript 教程 `—` ★2.8k
 - [zhonghuasheng/Tutorial](https://github.com/zhonghuasheng/Tutorial) — 后端 （Java Golang）全栈知识架构体系总结 `Shell` ★1.8k
@@ -357,21 +357,21 @@ Cesium、Mapbox、GIS 引擎、三维地球、气象海洋与地理数据。对�
 - [roger-hiro/BlogFN](https://github.com/roger-hiro/BlogFN) — 前端劝退指南，公众号[前端劝退师]的作者，微信：huab119，欢迎来内推 `—` ★707
 - [MrXujiang/frontend-developer-roadmap](https://github.com/MrXujiang/frontend-developer-roadmap) — 前端学习之路, 记录前端小白成长历程, 学习总结, 工具汇总, 打造开箱即用的学习体验 `—` ★623
 - [qufei1993/nextjs-learn-cn](https://github.com/qufei1993/nextjs-learn-cn) — Learn Next.js 中文教程 `MDX` ★367
-- [paradite/frontend-encyclopedia](https://github.com/paradite/frontend-encyclopedia) — 📜 Encyclopedia of frontend technologies `JavaScript` ★250
+- [paradite/frontend-encyclopedia](https://github.com/paradite/frontend-encyclopedia) — 📜 Encyclopedia of frontend technologies `JavaScript` ★249
 - [semlinker/angular-faq](https://github.com/semlinker/angular-faq) — Angular 常见问题汇总(2.x ~ 4.x) `—` ★215
-- [openharmony/docs](https://github.com/openharmony/docs) — 暂无描述 `Dockerfile` ★184
+- [openharmony/docs](https://github.com/openharmony/docs) — 暂无描述 `Dockerfile` ★185
 - [gluu1/front-end-navigator](https://github.com/gluu1/front-end-navigator) — 前端导航平台--收录前端业内优秀技术博客、框架，方便快速查找 `JavaScript` ★136
 - [PotoYang/spring-in-action-v6-translate](https://github.com/PotoYang/spring-in-action-v6-translate) — Spring实战（第6版）翻译项目 `—` ★25
 
 ### Awesome、书单与综合资源
 
-- [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) — Master programming by recreating your favorite technologies from scratch. `Markdown` ★569.2k
-- [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) — :books: Freely available programming books `Python` ★403.8k
-- [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub) — :octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub. `Python` ★195.2k
+- [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) — Master programming by recreating your favorite technologies from scratch. `Markdown` ★570.3k
+- [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) — :books: Freely available programming books `Python` ★404.1k
+- [521xueweihan/HelloGitHub](https://github.com/521xueweihan/HelloGitHub) — :octocat: 分享 GitHub 上有趣、入门级的开源项目。Share interesting, entry-level open source projects on GitHub. `Python` ★196.8k
 - [getify/You-Dont-Know-JS](https://github.com/getify/You-Dont-Know-JS) — A book series (2 published editions) on the JS language. `—` ★184.8k
-- [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) —  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy… `Swift` ★121k
-- [Anduin2017/HowToCook](https://github.com/Anduin2017/HowToCook) — Programmer's guide about how to cook at home. `—` ★104.8k
-- [Solido/awesome-flutter](https://github.com/Solido/awesome-flutter) — An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more. `Dart` ★62.2k
+- [jaywcjlove/awesome-mac](https://github.com/jaywcjlove/awesome-mac) —  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy… `Swift` ★121.4k
+- [Anduin2017/HowToCook](https://github.com/Anduin2017/HowToCook) — Programmer's guide about how to cook at home. `—` ★105k
+- [Solido/awesome-flutter](https://github.com/Solido/awesome-flutter) — An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more. `Dart` ★62.3k
 - [dylanaraps/pure-bash-bible](https://github.com/dylanaraps/pure-bash-bible) — 📖 A collection of pure bash alternatives to external processes. `Shell` ★41.7k
 - [denysdovhan/wtfjs](https://github.com/denysdovhan/wtfjs) — 🤪 A list of funny and tricky JavaScript examples `JavaScript` ★37.7k
 - [xitu/gold-miner](https://github.com/xitu/gold-miner) — 🥇掘金翻译计划，可能是世界最大最好的英译中技术社区，最懂读者和译者的翻译平台： `—` ★34.4k
@@ -393,13 +393,13 @@ Cesium、Mapbox、GIS 引擎、三维地球、气象海洋与地理数据。对�
 
 ### 静态站点与博客引擎
 
-- [gohugoio/hugo](https://github.com/gohugoio/hugo) — The world’s fastest framework for building websites. `Go` ★90.7k
-- [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) — AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and ta… `Python` ★84.6k
+- [gohugoio/hugo](https://github.com/gohugoio/hugo) — The world’s fastest framework for building websites. `Go` ★90.8k
+- [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) — AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and ta… `Python` ★86k
 - [hakimel/reveal.js](https://github.com/hakimel/reveal.js) — The HTML Presentation Framework `JavaScript` ★72.8k
 - [gatsbyjs/gatsby](https://github.com/gatsbyjs/gatsby) — React-based framework with performance, scalability, and security built in. `JavaScript` ★55.9k
 - [jekyll/jekyll](https://github.com/jekyll/jekyll) — :globe_with_meridians: Jekyll is a blog-aware static site generator in Ruby `Ruby` ★51.8k
 - [hexojs/hexo](https://github.com/hexojs/hexo) — A fast, simple & powerful blog framework, powered by Node.js. `TypeScript` ★41.8k
-- [halo-dev/halo](https://github.com/halo-dev/halo) — Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。 `Java` ★40.7k
+- [halo-dev/halo](https://github.com/halo-dev/halo) — Halo 是一款强大易用的开源建站工具，从个人博客、知识库，到企业官网、在线商城，Halo 都能助您轻松实现，一站式满足您的多样化建站需求。 `Java` ★40.8k
 - [docsifyjs/docsify](https://github.com/docsifyjs/docsify) — 🃏 A magical documentation site generator. `JavaScript` ★31.6k
 - [timqian/chinese-independent-blogs](https://github.com/timqian/chinese-independent-blogs) — 中文独立博客列表 `JavaScript` ★24.8k
 - [vuejs/vuepress](https://github.com/vuejs/vuepress) — 📝 Minimalistic Vue-powered static site generator `JavaScript` ★22.7k
@@ -408,7 +408,7 @@ Cesium、Mapbox、GIS 引擎、三维地球、气象海洋与地理数据。对�
 - [typecho/typecho](https://github.com/typecho/typecho) — A PHP Blogging Platform. Simple and Powerful. `PHP` ★12.5k
 - [notionnext-org/NotionNext](https://github.com/notionnext-org/NotionNext) — Turn your Notion workspace into a fast, customizable website. Built with Next.js + Notion API, with multi-platform deployment and no self… `JavaScript` ★12k
 - [leanote/leanote](https://github.com/leanote/leanote) — Not Just A Notepad! (golang + mongodb) http://leanote.org `JavaScript` ★11.7k
-- [zmister2016/MrDoc](https://github.com/zmister2016/MrDoc) — mrdoc,online document system developed based on python. It is suitable for individuals and small teams to manage documents, wiki, knowled… `JavaScript` ★3.2k
+- [zmister2016/MrDoc](https://github.com/zmister2016/MrDoc) — mrdoc,online document system developed based on python. It is suitable for individuals and small teams to manage documents, wiki, knowled… `JavaScript` ★3.3k
 - [vuepress/core](https://github.com/vuepress/core) — Vue-Powered Static Site Generator `TypeScript` ★2.8k
 - [ralscha/blog](https://github.com/ralscha/blog) — Source code for my blog posts `TypeScript` ★221
 - [dllcnx/docker-leanote](https://github.com/dllcnx/docker-leanote) — 暂无简介 `Shell` ★7
@@ -418,16 +418,16 @@ Cesium、Mapbox、GIS 引擎、三维地球、气象海洋与地理数据。对�
 
 - [iissnan/hexo-theme-next](https://github.com/iissnan/hexo-theme-next) — Elegant theme for Hexo. `JavaScript` ★15.7k
 - [giscus/giscus](https://github.com/giscus/giscus) — A commenting system powered by GitHub Discussions. :octocat: :speech_balloon: :gem: `TypeScript` ★12.3k
-- [gitalk/gitalk](https://github.com/gitalk/gitalk) — Gitalk — a comment component based on GitHub Discussions (current, 2.x). The GitHub Issues based 1.x line is end-of-life. `TypeScript` ★7.2k
+- [gitalk/gitalk](https://github.com/gitalk/gitalk) — Gitalk — a comment component based on GitHub Discussions (current, 2.x). The GitHub Issues based 1.x line is end-of-life. `TypeScript` ★7.1k
 - [EYHN/hexo-helper-live2d](https://github.com/EYHN/hexo-helper-live2d) — Add the Sseexxyyy live2d to your hexo! `JavaScript` ★3.9k
 - [vuepress-theme-hope/vuepress-theme-hope](https://github.com/vuepress-theme-hope/vuepress-theme-hope) — A vuepress theme with tons of features✨ `TypeScript` ★2.5k
 - [twikoojs/twikoo](https://github.com/twikoojs/twikoo) — 💬 一个简洁、安全、免费的静态网站评论系统 | A simple, safe, free comment system. `TypeScript` ★2.3k
 - [Fechin/hexo-theme-diaspora](https://github.com/Fechin/hexo-theme-diaspora) — Hexo theme, Blog theme, Clean, Responsive theme `JavaScript` ★1.3k
 - [D0n9X1n/hexo-blog-encrypt](https://github.com/D0n9X1n/hexo-blog-encrypt) — Yet, just another hexo plugin for security. `JavaScript` ★1k
-- [chengzhongxue/halo-theme-hao](https://github.com/chengzhongxue/halo-theme-hao) — 暂无简介 `CSS` ★839
-- [zthxxx/hexo-theme-Wikitten](https://github.com/zthxxx/hexo-theme-Wikitten) — A theme of Hexo for personal wiki which seems like Wikitten style. `JavaScript` ★700
+- [chengzhongxue/halo-theme-hao](https://github.com/chengzhongxue/halo-theme-hao) — 暂无简介 `CSS` ★838
+- [zthxxx/hexo-theme-Wikitten](https://github.com/zthxxx/hexo-theme-Wikitten) — A theme of Hexo for personal wiki which seems like Wikitten style. `JavaScript` ★699
 - [Mrminfive/hexo-theme-skapp](https://github.com/Mrminfive/hexo-theme-skapp) — The hexo flat design theme(扁平化简约主题) `JavaScript` ★470
-- [WongMinHo/hexo-theme-miho](https://github.com/WongMinHo/hexo-theme-miho) — 🍺一款单栏响应式的hexo主题, A single column response for hexo . https://blog.minhow.com `CSS` ★199
+- [WongMinHo/hexo-theme-miho](https://github.com/WongMinHo/hexo-theme-miho) — 🍺一款单栏响应式的hexo主题, A single column response for hexo . https://blog.minhow.com `CSS` ★198
 - [levblanc/hexo-theme-aero-dual](https://github.com/levblanc/hexo-theme-aero-dual) — 暂无简介 `CSS` ★163
 - [D0n9X1n/hexo-tag-cloud](https://github.com/D0n9X1n/hexo-tag-cloud) — Yet, just another tag cloud plugin for hexo. `JavaScript` ★153
 - [dllcnx/leanote-simple-pebbles](https://github.com/dllcnx/leanote-simple-pebbles) — 基于官方simple-pebbles主题进行修改 `HTML` ★5
@@ -439,17 +439,17 @@ NAS、媒体、笔记、Git 托管、桌面应用与系统增强。对应原 Lis
 
 ### 媒体、网盘与阅读
 
-- [obsproject/obs-studio](https://github.com/obsproject/obs-studio) — OBS Studio - Free and open source software for live streaming and screen recording `C` ★80.9k
-- [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) — Mirror of https://git.ffmpeg.org/ffmpeg.git `C` ★69.5k
-- [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) — The Free Software Media System - Server Backend & API `C#` ★60.5k
-- [lyswhut/lx-music-desktop](https://github.com/lyswhut/lx-music-desktop) — 一个基于 Electron 的音乐软件 `TypeScript` ★56.4k
-- [ngosang/trackerslist](https://github.com/ngosang/trackerslist) — Updated list of public BitTorrent trackers `—` ★56k
+- [obsproject/obs-studio](https://github.com/obsproject/obs-studio) — OBS Studio - Free and open source software for live streaming and screen recording `C` ★81.4k
+- [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) — Mirror of https://git.ffmpeg.org/ffmpeg.git `C` ★70k
+- [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) — The Free Software Media System - Server Backend & API `C#` ★60.8k
+- [lyswhut/lx-music-desktop](https://github.com/lyswhut/lx-music-desktop) — 一个基于 Electron 的音乐软件 `TypeScript` ★56.6k
+- [ngosang/trackerslist](https://github.com/ngosang/trackerslist) — Updated list of public BitTorrent trackers `—` ★56.1k
 - [AlistGo/alist](https://github.com/AlistGo/alist) — 🗂️A file list/WebDAV program that supports multiple storages, powered by Gin and Solidjs. / 一个支持多存储的文件列表/WebDAV程序，使用 Gin 和 Solidjs。 `Go` ★50.5k
-- [iina/iina](https://github.com/iina/iina) — The modern video player for macOS. `Swift` ★47.5k
+- [iina/iina](https://github.com/iina/iina) — The modern video player for macOS. `Swift` ★47.6k
 - [gedoor/legado](https://github.com/gedoor/legado) — Legado 3.0 Book Reader with powerful controls & full functions❤️阅读3.0, 阅读是一款可以自定义来源阅读网络内容的工具，为广大网络文学爱好者提供一种方便、快捷舒适的试读体验。 `Kotlin` ★47.4k
-- [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) — qBittorrent BitTorrent client `C++` ★42.6k
-- [maotoumao/MusicFree](https://github.com/maotoumao/MusicFree) — 插件化、定制化、无广告的免费音乐播放器 `TypeScript` ★29.8k
-- [navidrome/navidrome](https://github.com/navidrome/navidrome) — 🎧 Your Personal Streaming Service `Go` ★25.4k
+- [qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) — qBittorrent BitTorrent client `C++` ★42.9k
+- [maotoumao/MusicFree](https://github.com/maotoumao/MusicFree) — 插件化、定制化、无广告的免费音乐播放器 `TypeScript` ★30.1k
+- [navidrome/navidrome](https://github.com/navidrome/navidrome) — 🎧 Your Personal Streaming Service `Go` ★25.5k
 - [nondanee/UnblockNeteaseMusic](https://github.com/nondanee/UnblockNeteaseMusic) — Revive unavailable songs for Netease Cloud Music `JavaScript` ★17.3k
 - [XIU2/Yuedu](https://github.com/XIU2/Yuedu) — 📚「阅读」自用书源分享 `—` ★12.9k
 - [hectorqin/reader](https://github.com/hectorqin/reader) — 暂无简介 `TypeScript` ★11.1k
@@ -471,25 +471,25 @@ NAS、媒体、笔记、Git 托管、桌面应用与系统增强。对应原 Lis
 ### 笔记、CMS 与知识库
 
 - [strapi/strapi](https://github.com/strapi/strapi) — 🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first. `TypeScript` ★73.6k
-- [usememos/memos](https://github.com/usememos/memos) — Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays … `Go` ★65.1k
+- [usememos/memos](https://github.com/usememos/memos) — Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays … `Go` ★65.2k
 
 ### Git 托管、证书、Docker 与运维
 
-- [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) — #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere `TypeScript` ★98.8k
-- [go-gitea/gitea](https://github.com/go-gitea/gitea) — Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaborati… `Go` ★59.6k
-- [gogs/gogs](https://github.com/gogs/gogs) — The painless way to host your own Git service `Go` ★48k
-- [acmesh-official/acme.sh](https://github.com/acmesh-official/acme.sh) — A pure Unix shell script ACME client for SSL / TLS certificate automation `Shell` ★48k
+- [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) — #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere `TypeScript` ★99.4k
+- [go-gitea/gitea](https://github.com/go-gitea/gitea) — Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaborati… `Go` ★59.7k
+- [acmesh-official/acme.sh](https://github.com/acmesh-official/acme.sh) — A pure Unix shell script ACME client for SSL / TLS certificate automation `Shell` ★48.1k
+- [gogs/gogs](https://github.com/gogs/gogs) — The painless way to host your own Git service `Go` ★48.1k
 - [IceWhaleTech/CasaOS](https://github.com/IceWhaleTech/CasaOS) — CasaOS - A simple, easy-to-use, elegant open-source Personal Cloud system. `Go` ★37.9k
-- [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) — Docker container for managing Nginx proxy hosts with a simple, powerful interface `JavaScript` ★35k
-- [gethomepage/homepage](https://github.com/gethomepage/homepage) — A highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations. `JavaScript` ★34.1k
-- [bitwarden/server](https://github.com/bitwarden/server) — Bitwarden infrastructure/backend (API, database, Docker, etc). `C#` ★20.8k
-- [windmill-labs/windmill](https://github.com/windmill-labs/windmill) — Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect an… `Rust` ★19.1k
+- [NginxProxyManager/nginx-proxy-manager](https://github.com/NginxProxyManager/nginx-proxy-manager) — Docker container for managing Nginx proxy hosts with a simple, powerful interface `JavaScript` ★35.1k
+- [gethomepage/homepage](https://github.com/gethomepage/homepage) — A highly customizable homepage (or startpage / application dashboard) with Docker and service API integrations. `JavaScript` ★34.2k
+- [bitwarden/server](https://github.com/bitwarden/server) — Bitwarden infrastructure/backend (API, database, Docker, etc). `C#` ★20.9k
+- [windmill-labs/windmill](https://github.com/windmill-labs/windmill) — Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect an… `Rust` ★19.2k
 - [certimate-go/certimate](https://github.com/certimate-go/certimate) — An open-source and free self-hosted SSL certificates ACME tool, automates the full-cycle of issuance, deployment, renewal, and monitoring… `Go` ★9.5k
 - [ronggang/transmission-web-control](https://github.com/ronggang/transmission-web-control) — 一个 Transmission 浏览器管理界面。Transmission Web Control is a custom web UI. （该项目不再维护。） `CSS` ★4.7k
 - [helloxz/onenav](https://github.com/helloxz/onenav) — 使用PHP + SQLite 3开发的书签管理系统，将浏览器书签集中式管理，做到一处部署，随处访问。 `JavaScript` ★3.1k
 - [themepark-dev/theme.park](https://github.com/themepark-dev/theme.park) — A collection of themes/skins for 50 selfhosted apps! `CSS` ★3.1k
 - [cym1102/nginxWebUI](https://github.com/cym1102/nginxWebUI) — Nginx Web page configuration tool. Use web pages to quickly configure Nginx. Nginx网页管理工具，使用网页来快速配置与管理nginx单机与集群 `HTML` ★2.6k
-- [ONLYOFFICE/onlyoffice-nextcloud](https://github.com/ONLYOFFICE/onlyoffice-nextcloud) — The app which enables the users to edit office documents from Nextcloud using ONLYOFFICE Document Server, allows multiple users to collab… `PHP` ★762
+- [ONLYOFFICE/onlyoffice-nextcloud](https://github.com/ONLYOFFICE/onlyoffice-nextcloud) — The app which enables the users to edit office documents from Nextcloud using ONLYOFFICE Document Server, allows multiple users to collab… `PHP` ★764
 - [ONLYOFFICE/docker-onlyoffice-nextcloud](https://github.com/ONLYOFFICE/docker-onlyoffice-nextcloud) — 暂无简介 `Shell` ★419
 - [ONLYOFFICE/onlyoffice-owncloud](https://github.com/ONLYOFFICE/onlyoffice-owncloud) — The app which enables the users to edit office documents from ownCloud using ONLYOFFICE Document Server, allows multiple users to collabo… `JavaScript` ★328
 - [dzhuang/tinymediamanager-docker](https://github.com/dzhuang/tinymediamanager-docker) — A repository for creating a docker container including TinyMediaManager with GUI interface. `Dockerfile` ★135
@@ -498,17 +498,17 @@ NAS、媒体、笔记、Git 托管、桌面应用与系统增强。对应原 Lis
 
 ### 桌面应用与系统增强
 
-- [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) — Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troublesh… `Batchfile` ★203.3k
-- [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) — 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (g… `Shell` ★191.2k
-- [ventoy/Ventoy](https://github.com/ventoy/Ventoy) — A new bootable USB solution. `C` ★81.9k
+- [massgravel/Microsoft-Activation-Scripts](https://github.com/massgravel/Microsoft-Activation-Scripts) — Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troublesh… `Batchfile` ★204.1k
+- [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) — 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (g… `Shell` ★191.4k
+- [ventoy/Ventoy](https://github.com/ventoy/Ventoy) — A new bootable USB solution. `C` ★82.2k
 - [Eugeny/tabby](https://github.com/Eugeny/tabby) — A terminal for a more modern age `TypeScript` ★75.9k
 - [CorentinTh/it-tools](https://github.com/CorentinTh/it-tools) — Collection of handy online tools for developers, with great UX. `Vue` ★41.5k
 - [Molunerfinn/PicGo](https://github.com/Molunerfinn/PicGo) — :rocket: The Ultimate Image Uploader for Efficient Creators. Supports Obsidian, Typora, VS Code etc. and 60+ image hosting services  (S3,… `TypeScript` ★27.6k
-- [mbadolato/iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) — Our next-generation, interactive app is currently in beta!  Come try it out at terminalthemes.com! Over 1250 terminal color schemes/theme… `Shell` ★27.4k
+- [mbadolato/iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) — Our next-generation, interactive app is currently in beta!  Come try it out at terminalthemes.com! Over 1300 terminal color schemes/theme… `Shell` ★27.4k
 - [brave/brave-browser](https://github.com/brave/brave-browser) — Brave browser for Android, iOS, Linux, macOS, Windows. `—` ★24.5k
 - [AutomaApp/automa](https://github.com/AutomaApp/automa) — A browser extension for automating your browser by connecting blocks `Vue` ★21.7k
 - [JohnCoates/Aerial](https://github.com/JohnCoates/Aerial) — Apple TV Aerial Screensaver for Mac `Swift` ★21.4k
-- [memstechtips/Winhance](https://github.com/memstechtips/Winhance) — Application designed to optimize, customize and enhance your Windows experience. `C#` ★15.7k
+- [memstechtips/Winhance](https://github.com/memstechtips/Winhance) — Application designed to optimize, customize and enhance your Windows experience. `C#` ★15.9k
 - [Powerlevel9k/powerlevel9k](https://github.com/Powerlevel9k/powerlevel9k) — Powerlevel9k was a tool for building a beautiful and highly functional CLI, customized for you. P9k had a substantial impact on CLI UX, a… `Shell` ★13.4k
 - [wechatsync/Wechatsync](https://github.com/wechatsync/Wechatsync) — 一键同步文章到多个内容平台，支持今日头条、WordPress、知乎、简书、掘金、CSDN、typecho各大平台，一次发布，多平台同步发布。解放个人生产力 `TypeScript` ★6.8k
 - [andreafrancia/trash-cli](https://github.com/andreafrancia/trash-cli) — Command line interface to the freedesktop.org trashcan. `Python` ★4.7k
@@ -526,7 +526,7 @@ NAS、媒体、笔记、Git 托管、桌面应用与系统增强。对应原 Lis
 - [ionic-team/ionic-framework](https://github.com/ionic-team/ionic-framework) — A powerful cross-platform UI toolkit for building native-quality iOS, Android, and Progressive Web Apps with HTML, CSS, and JavaScript. `TypeScript` ★52.8k
 - [NervJS/taro](https://github.com/NervJS/taro) — 开放式跨端跨框架解决方案，支持使用 React/Vue 等框架来开发微信/京东/百度/支付宝/字节跳动/ QQ 小程序/H5/React Native 等应用。 `TypeScript` ★37.8k
 - [youzan/vant](https://github.com/youzan/vant) — A lightweight, customizable Vue UI library for mobile web apps. `TypeScript` ★24.4k
-- [Tencent/vConsole](https://github.com/Tencent/vConsole) — A lightweight, extendable front-end developer tool for mobile web page. `TypeScript` ★17.6k
+- [Tencent/vConsole](https://github.com/Tencent/vConsole) — A lightweight, extendable front-end developer tool for mobile web page. `TypeScript` ★17.5k
 - [airyland/vux](https://github.com/airyland/vux) — Mobile UI Components based on Vue & WeUI `Vue` ★17.4k
 - [didi/cube-ui](https://github.com/didi/cube-ui) — :large_orange_diamond: A fantastic mobile ui lib implement by Vue `JavaScript` ★9.1k
 - [jd-opensource/nutui](https://github.com/jd-opensource/nutui) — 京东风格的移动端 Vue 组件库，支持多端小程序(A Vue.js UI Toolkit for Mobile Web) `Vue` ★6.5k
@@ -535,8 +535,8 @@ NAS、媒体、笔记、Git 托管、桌面应用与系统增强。对应原 Lis
 
 ### Cordova / Android / Flutter / RN
 
-- [react/react-native](https://github.com/react/react-native) — A framework for building native applications using React `C++` ★127.1k
-- [electron/electron](https://github.com/electron/electron) — :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS `C++` ★124.3k
+- [react/react-native](https://github.com/react/react-native) — A framework for building native applications using React `C++` ★127.2k
+- [electron/electron](https://github.com/electron/electron) — :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS `C++` ★124.4k
 - [liriliri/eruda](https://github.com/liriliri/eruda) — Console for mobile browsers `JavaScript` ★21.3k
 - [getActivity/XXPermissions](https://github.com/getActivity/XXPermissions) — Android Permissions Framework, Adapt to Android 17 `Java` ★6.8k
 - [ikew0ng/SwipeBackLayout](https://github.com/ikew0ng/SwipeBackLayout) — An Android library that help you to build app with swipe back gesture. `Java` ★6.1k
@@ -561,7 +561,7 @@ NAS、媒体、笔记、Git 托管、桌面应用与系统增强。对应原 Lis
 
 ### 组件库与 Design System
 
-- [shadcn-ui/ui](https://github.com/shadcn-ui/ui) — Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and mak… `TypeScript` ★130.6k
+- [shadcn-ui/ui](https://github.com/shadcn-ui/ui) — Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and mak… `TypeScript` ★131.2k
 - [mui/material-ui](https://github.com/mui/material-ui) — Material UI: Comprehensive React component library that implements Google's Material Design. Free forever. `JavaScript` ★99.5k
 - [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) — A utility-first CSS framework for rapid UI development. `TypeScript` ★99.2k
 - [FortAwesome/Font-Awesome](https://github.com/FortAwesome/Font-Awesome) — The iconic SVG, font, and CSS toolkit `JavaScript` ★77.1k
@@ -571,7 +571,7 @@ NAS、媒体、笔记、Git 托管、桌面应用与系统增强。对应原 Lis
 - [layui/layui](https://github.com/layui/layui) — 一套遵循浏览器原生态开发模式的 Web UI 组件库。 `JavaScript` ★30.6k
 - [element-plus/element-plus](https://github.com/element-plus/element-plus) — 🎉 A Vue.js 3 UI Library made by Element team `TypeScript` ★27.9k
 - [nilbuild/driver.js](https://github.com/nilbuild/driver.js) — A lightweight, dependency-free JavaScript library for guiding user focus across the page. `TypeScript` ★27.4k
-- [lucide-icons/lucide](https://github.com/lucide-icons/lucide) — Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files f… `TypeScript` ★26.5k
+- [lucide-icons/lucide](https://github.com/lucide-icons/lucide) — Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files f… `TypeScript` ★26.7k
 - [hammerjs/hammer.js](https://github.com/hammerjs/hammer.js) — A javascript library for multi-touch gestures :// You can touch this `JavaScript` ★24.3k
 - [unocss/unocss](https://github.com/unocss/unocss) — The instant on-demand atomic CSS engine. `TypeScript` ★19k
 - [emotion-js/emotion](https://github.com/emotion-js/emotion) — 👩‍🎤 CSS-in-JS library designed for high performance style composition `JavaScript` ★18k
@@ -626,13 +626,13 @@ NAS、媒体、笔记、Git 托管、桌面应用与系统增强。对应原 Lis
 - [aitboudad/ngx-loading-bar](https://github.com/aitboudad/ngx-loading-bar) — Automatic page loading / progress bar for Angular `TypeScript` ★789
 - [swimlane/ngx-dnd](https://github.com/swimlane/ngx-dnd) — 🕶  Drag, Drop and Sorting Library for Angular2 and beyond! `TypeScript` ★572
 - [Cordobo/angularx-qrcode](https://github.com/Cordobo/angularx-qrcode) — A fast and easy-to-use Angular QR Code Generator library with Ivy support `TypeScript` ★512
-- [maxisam/ngx-clipboard](https://github.com/maxisam/ngx-clipboard) — A pure angular clipboard directive `TypeScript` ★506
+- [maxisam/ngx-clipboard](https://github.com/maxisam/ngx-clipboard) — A pure angular clipboard directive `TypeScript` ★505
 - [zefoy/ngx-color-picker](https://github.com/zefoy/ngx-color-picker) — Color picker widget for the Angular (version 2 and newer) `TypeScript` ★475
 - [SortableJS/ngx-sortablejs](https://github.com/SortableJS/ngx-sortablejs) — Angular 2+ binding to SortableJS. Previously known as angular-sortablejs `TypeScript` ★470
 - [nobitagit/ng-material-floating-button](https://github.com/nobitagit/ng-material-floating-button) — Material design floating menu with action buttons implemented as an Angularjs directive. `JavaScript` ★461
 - [scttcper/ngx-color](https://github.com/scttcper/ngx-color) — 🎨 Color Pickers from Sketch, Photoshop, Chrome, Github, Twitter & more `TypeScript` ★443
-- [cipchk/ngx-weui](https://github.com/cipchk/ngx-weui) — WeUI for angular `TypeScript` ★419
 - [rpocklin/angular-timeline](https://github.com/rpocklin/angular-timeline) — An Angular.JS directive that generates a responsive, data-driven vertical timeline to tell a story,  show history or describe a sequence … `CSS` ★419
+- [cipchk/ngx-weui](https://github.com/cipchk/ngx-weui) — WeUI for angular `TypeScript` ★418
 - [akserg/ng2-slim-loading-bar](https://github.com/akserg/ng2-slim-loading-bar) — Angular 2 component shows slim loading bar at the top of the page. `TypeScript` ★348
 - [valor-software/ng2-tree](https://github.com/valor-software/ng2-tree) — Angular tree component `TypeScript` ★346
 - [dschnelldavis/angular2-json-schema-form](https://github.com/dschnelldavis/angular2-json-schema-form) — Angular 2 JSON Schema Form builder `TypeScript` ★284
@@ -654,7 +654,7 @@ NAS、媒体、笔记、Git 托管、桌面应用与系统增强。对应原 Lis
 
 ### 图表与数据可视化
 
-- [apache/echarts](https://github.com/apache/echarts) — Apache ECharts is a powerful, interactive charting and data visualization library for browser `TypeScript` ★67.9k
+- [apache/echarts](https://github.com/apache/echarts) — Apache ECharts is a powerful, interactive charting and data visualization library for browser `TypeScript` ★68k
 - [chartjs/Chart.js](https://github.com/chartjs/Chart.js) — Simple HTML5 Charts using the <canvas> tag `JavaScript` ★67.9k
 - [plotly/plotly.js](https://github.com/plotly/plotly.js) — Open-source JavaScript charting library behind Plotly and Dash `JavaScript` ★18.4k
 - [ag-grid/ag-grid](https://github.com/ag-grid/ag-grid) — The best JavaScript Data Table for building Enterprise Applications. Supports React / Angular / Vue / Plain JavaScript. `TypeScript` ★15.7k
@@ -672,13 +672,13 @@ NAS、媒体、笔记、Git 托管、桌面应用与系统增强。对应原 Lis
 
 ### 动画、拖拽与交互
 
-- [animate-css/animate.css](https://github.com/animate-css/animate.css) — 🍿 A cross-browser library of CSS animations. As easy to use as an easy thing. `CSS` ★83.1k
+- [animate-css/animate.css](https://github.com/animate-css/animate.css) — 🍿 A cross-browser library of CSS animations. As easy to use as an easy thing. `CSS` ★83.2k
 - [nolimits4web/swiper](https://github.com/nolimits4web/swiper) — Most modern mobile touch slider with hardware accelerated transitions `TypeScript` ★41.9k
 - [alvarotrigo/fullPage.js](https://github.com/alvarotrigo/fullPage.js) — fullPage plugin by Alvaro Trigo. Create full screen pages fast and simple `JavaScript` ★35.3k
 - [SortableJS/Sortable](https://github.com/SortableJS/Sortable) — Reorderable drag-and-drop lists for modern browsers and touch devices. No jQuery or framework required. `JavaScript` ★31.2k
 - [michalsnik/aos](https://github.com/michalsnik/aos) — Animate on scroll library `JavaScript` ★28k
 - [bevacqua/dragula](https://github.com/bevacqua/dragula) — :ok_hand: Drag and drop so simple it hurts `JavaScript` ★22.1k
-- [PavelDoGreat/WebGL-Fluid-Simulation](https://github.com/PavelDoGreat/WebGL-Fluid-Simulation) — Play with fluids in your browser (works even on mobile) `JavaScript` ★17k
+- [PavelDoGreat/WebGL-Fluid-Simulation](https://github.com/PavelDoGreat/WebGL-Fluid-Simulation) — Play with fluids in your browser (works even on mobile) `JavaScript` ★17.1k
 - [mattboldt/typed.js](https://github.com/mattboldt/typed.js) — A JavaScript Typing Animation Library `JavaScript` ★16.3k
 - [fkhadra/react-toastify](https://github.com/fkhadra/react-toastify) — React notification made easy 🚀 ! `TypeScript` ★13.4k
 - [clauderic/react-sortable-hoc](https://github.com/clauderic/react-sortable-hoc) — A set of higher-order components to turn any list into an animated, accessible and touch-friendly sortable list✌️ `JavaScript` ★10.9k
@@ -695,7 +695,7 @@ NAS、媒体、笔记、Git 托管、桌面应用与系统增强。对应原 Lis
 - [kutlugsahin/smooth-dnd](https://github.com/kutlugsahin/smooth-dnd) — drag and drop library for javascript `TypeScript` ★650
 - [tomchentw/react-toastr](https://github.com/tomchentw/react-toastr) — React.js toastr component `JavaScript` ★616
 - [Schum123/svelte-loading-spinners](https://github.com/Schum123/svelte-loading-spinners) — A collection of loading spinner components for SvelteJs `Svelte` ★528
-- [IsraelZablianov/draggable-vue-directive](https://github.com/IsraelZablianov/draggable-vue-directive) — Vue2 directive that handles drag & drop `TypeScript` ★303
+- [IsraelZablianov/draggable-vue-directive](https://github.com/IsraelZablianov/draggable-vue-directive) — Vue2 directive that handles drag & drop `TypeScript` ★304
 - [qgh810/dnd](https://github.com/qgh810/dnd) — drag and drop 基于原生js的拖放库 带vue组件 兼容移动端, 兼容ie `JavaScript` ★234
 - [jesusoterogomez/react-notify-toast](https://github.com/jesusoterogomez/react-notify-toast) — Toast notifications for React.js `JavaScript` ★183
 - [adopted-ember-addons/ember-drag-sort](https://github.com/adopted-ember-addons/ember-drag-sort) — A sortable list component with support for multiple and nested lists `JavaScript` ★92
@@ -703,8 +703,8 @@ NAS、媒体、笔记、Git 托管、桌面应用与系统增强。对应原 Lis
 
 ### 编辑器、Markdown 与画布
 
-- [mrdoob/three.js](https://github.com/mrdoob/three.js) — JavaScript 3D Library. `JavaScript` ★121.2k
-- [juliangarnier/anime](https://github.com/juliangarnier/anime) — JavaScript animation engine `JavaScript` ★75.8k
+- [mrdoob/three.js](https://github.com/mrdoob/three.js) — JavaScript 3D Library. `JavaScript` ★121.9k
+- [juliangarnier/anime](https://github.com/juliangarnier/anime) — JavaScript animation engine `JavaScript` ★76.2k
 - [mozilla/pdf.js](https://github.com/mozilla/pdf.js) — PDF Reader in JavaScript `JavaScript` ★54.3k
 - [niklasvh/html2canvas](https://github.com/niklasvh/html2canvas) — Screenshots with JavaScript `TypeScript` ★31.9k
 - [fabricjs/fabric.js](https://github.com/fabricjs/fabric.js) — Javascript Canvas Library, SVG-to-Canvas (& canvas-to-SVG) Parser `TypeScript` ★31.6k
@@ -719,7 +719,7 @@ NAS、媒体、笔记、Git 托管、桌面应用与系统增强。对应原 Lis
 - [ajaxorg/ace-builds](https://github.com/ajaxorg/ace-builds) — Packaged version of Ace code editor `JavaScript` ★3.1k
 - [vueup/vue-quill](https://github.com/vueup/vue-quill) — Rich Text Editor Component for Vue 3. `TypeScript` ★1.3k
 - [thlorenz/brace](https://github.com/thlorenz/brace) — 📔 browserify compatible version of the ace editor. `JavaScript` ★1.1k
-- [chairuosen/vue2-ace-editor](https://github.com/chairuosen/vue2-ace-editor) — 暂无简介 `JavaScript` ★361
+- [chairuosen/vue2-ace-editor](https://github.com/chairuosen/vue2-ace-editor) — 暂无简介 `JavaScript` ★360
 - [dllcnx/vue-document-ace](https://github.com/dllcnx/vue-document-ace) — 编辑器文档 `Vue` ★3
 
 ## ⚛️ 前端框架与运行时
@@ -732,8 +732,8 @@ Vue / React / Angular / Svelte 等框架核心与配套生态。对应原「⭐�
 
 ### React / Next
 
-- [react/react](https://github.com/react/react) — The library for web and native user interfaces. `JavaScript` ★252.6k
-- [vercel/next.js](https://github.com/vercel/next.js) — The React Framework `JavaScript` ★144k
+- [react/react](https://github.com/react/react) — The library for web and native user interfaces. `JavaScript` ★251.5k
+- [vercel/next.js](https://github.com/vercel/next.js) — The React Framework `JavaScript` ★144.1k
 - [jaredpalmer/razzle](https://github.com/jaredpalmer/razzle) — ✨ Create server-rendered universal JavaScript applications with no configuration `JavaScript` ★11k
 
 ### Angular
@@ -746,11 +746,11 @@ Vue / React / Angular / Svelte 等框架核心与配套生态。对应原「⭐�
 
 ### Svelte / Solid / 其他框架
 
-- [sveltejs/svelte](https://github.com/sveltejs/svelte) — web development for the rest of us `JavaScript` ★90.2k
+- [sveltejs/svelte](https://github.com/sveltejs/svelte) — web development for the rest of us `JavaScript` ★90.3k
 - [preactjs/preact](https://github.com/preactjs/preact) — ⚛️ Fast 3kB React alternative with the same modern API. Components & Virtual DOM. `JavaScript` ★39.1k
 - [solidjs/solid](https://github.com/solidjs/solid) — A declarative, efficient, and flexible JavaScript library for building user interfaces. `TypeScript` ★37.1k
 - [emberjs/ember.js](https://github.com/emberjs/ember.js) — Ember.js - A JavaScript framework for creating ambitious web applications `JavaScript` ★22.6k
-- [sveltejs/kit](https://github.com/sveltejs/kit) — web development, streamlined `JavaScript` ★20.9k
+- [sveltejs/kit](https://github.com/sveltejs/kit) — web development, streamlined `JavaScript` ★21k
 - [Tencent/omi](https://github.com/Tencent/omi) — Web Components Framework - Web组件框架 `TypeScript` ★13.3k
 - [EmilTholin/svelte-routing](https://github.com/EmilTholin/svelte-routing) — A declarative Svelte routing library with SSR support `JavaScript` ★2k
 - [ItalyPaleAle/svelte-spa-router](https://github.com/ItalyPaleAle/svelte-spa-router) — Router for SPAs using Svelte `Svelte` ★1.6k
@@ -758,7 +758,7 @@ Vue / React / Angular / Svelte 等框架核心与配套生态。对应原「⭐�
 
 ### 请求、状态、工具库与运行时
 
-- [axios/axios](https://github.com/axios/axios) — Promise based HTTP client for the browser and node.js `JavaScript` ★109.4k
+- [axios/axios](https://github.com/axios/axios) — Promise based HTTP client for the browser and node.js `JavaScript` ★109.5k
 - [iamkun/dayjs](https://github.com/iamkun/dayjs) — ⏰ Day.js 2kB immutable date-time library alternative to Moment.js with the same modern API `JavaScript` ★48.6k
 - [moment/moment](https://github.com/moment/moment) — Parse, validate, manipulate, and display dates in javascript. `JavaScript` ★47.8k
 - [markedjs/marked](https://github.com/markedjs/marked) — A markdown parser and compiler. Built for speed. `JavaScript` ★37.4k
@@ -777,7 +777,7 @@ Vue / React / Angular / Svelte 等框架核心与配套生态。对应原「⭐�
 - [mqttjs/MQTT.js](https://github.com/mqttjs/MQTT.js) — The MQTT client for Node.js and the browser `TypeScript` ★9.1k
 - [sockjs/sockjs-client](https://github.com/sockjs/sockjs-client) — WebSocket emulation - Javascript client `JavaScript` ★8.5k
 - [mde/ejs](https://github.com/mde/ejs) — Embedded JavaScript templates -- http://ejs.co `JavaScript` ★8.1k
-- [nanostores/nanostores](https://github.com/nanostores/nanostores) — A tiny (340 bytes) state manager for React/RN/Preact/Vue/Svelte with many atomic tree-shakable stores `TypeScript` ★7.8k
+- [nanostores/nanostores](https://github.com/nanostores/nanostores) — A tiny (340 bytes) state manager for React/RN/Preact/Vue/Svelte with many atomic tree-shakable stores `TypeScript` ★7.7k
 - [nodeca/js-yaml](https://github.com/nodeca/js-yaml) — JavaScript YAML parser and dumper. Very fast. `TypeScript` ★6.6k
 - [sodiray/radash](https://github.com/sodiray/radash) — Functional utility library - modern, simple, typed, powerful `TypeScript` ★4.8k
 - [zh-lx/pinyin-pro](https://github.com/zh-lx/pinyin-pro) — 中文转拼音、拼音音调、拼音声母、拼音韵母、多音字拼音、姓氏拼音、拼音匹配、中文分词 `TypeScript` ★4.8k
@@ -799,12 +799,12 @@ Vue / React / Angular / Svelte 等框架核心与配套生态。对应原「⭐�
 
 ### 构建、打包与包管理
 
-- [nodejs/node](https://github.com/nodejs/node) — Node.js JavaScript runtime ✨🐢🚀✨ `JavaScript` ★123.7k
-- [oven-sh/bun](https://github.com/oven-sh/bun) — Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one `Rust` ★97.4k
-- [nvm-sh/nvm](https://github.com/nvm-sh/nvm) — Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions. `Shell` ★96.3k
+- [nodejs/node](https://github.com/nodejs/node) — Node.js JavaScript runtime ✨🐢🚀✨ `JavaScript` ★122.7k
+- [oven-sh/bun](https://github.com/oven-sh/bun) — Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one `Rust` ★97.5k
+- [nvm-sh/nvm](https://github.com/nvm-sh/nvm) — Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions. `Shell` ★96.5k
 - [vitejs/vite](https://github.com/vitejs/vite) — Next generation frontend tooling. It's fast! `TypeScript` ★84.6k
 - [webpack/webpack](https://github.com/webpack/webpack) — A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the applic… `JavaScript` ★66k
-- [nvm-windows/nvm](https://github.com/nvm-windows/nvm) — The Node.js version manager for Windows. `Inno Setup` ★48.3k
+- [nvm-windows/nvm](https://github.com/nvm-windows/nvm) — The Node.js version manager for Windows. `Inno Setup` ★48.4k
 - [yarnpkg/yarn](https://github.com/yarnpkg/yarn) — The 1.x line is frozen - features and bugfixes now happen on https://github.com/yarnpkg/berry `JavaScript` ★41.5k
 - [pnpm/pnpm](https://github.com/pnpm/pnpm) — Fast, disk space efficient package manager `Rust` ★37.3k
 - [lerna/lerna](https://github.com/lerna/lerna) — Lerna is a fast, modern build system for managing and publishing multiple JavaScript/TypeScript packages from the same repository. `TypeScript` ★36k
@@ -842,7 +842,7 @@ Vue / React / Angular / Svelte 等框架核心与配套生态。对应原「⭐�
 
 ### 测试、Lint、Git 与发布
 
-- [microsoft/playwright](https://github.com/microsoft/playwright) — Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. `TypeScript` ★102.5k
+- [microsoft/playwright](https://github.com/microsoft/playwright) — Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. `TypeScript` ★103k
 - [puppeteer/puppeteer](https://github.com/puppeteer/puppeteer) — JavaScript API for Chrome and Firefox `TypeScript` ★96k
 - [cypress-io/cypress](https://github.com/cypress-io/cypress) — Fast, easy and reliable testing for anything that runs in a browser. `TypeScript` ★51.1k
 - [typicode/husky](https://github.com/typicode/husky) — Git hooks made easy 🐶 woof! `JavaScript` ★35.4k
@@ -856,19 +856,19 @@ Vue / React / Angular / Svelte 等框架核心与配套生态。对应原「⭐�
 - [mgechev/codelyzer](https://github.com/mgechev/codelyzer) — Static analysis for Angular projects. `TypeScript` ★2.5k
 - [streamich/git-cz](https://github.com/streamich/git-cz) — Semantic Git commits `JavaScript` ★1.9k
 - [th0r/npm-upgrade](https://github.com/th0r/npm-upgrade) — Interactive CLI utility to easily update outdated NPM dependencies `JavaScript` ★337
-- [smollweide/node-mock-server](https://github.com/smollweide/node-mock-server) — File based Node REST API mock server `JavaScript` ★255
+- [smollweide/node-mock-server](https://github.com/smollweide/node-mock-server) — File based Node REST API mock server `JavaScript` ★254
 
 ### 脚手架、CLI 与编辑器插件
 
-- [jgm/pandoc](https://github.com/jgm/pandoc) — Universal markup converter `Haskell` ★47.4k
+- [jgm/pandoc](https://github.com/jgm/pandoc) — Universal markup converter `Haskell` ★47.3k
 - [google/zx](https://github.com/google/zx) — A tool for writing better scripts `JavaScript` ★45.9k
 - [Kong/insomnia](https://github.com/Kong/insomnia) — The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage. `TypeScript` ★40.2k
 - [lovell/sharp](https://github.com/lovell/sharp) — High performance Node.js image processing, the fastest module to resize JPEG, PNG, WebP, AVIF and TIFF images. Uses the libvips library. `JavaScript` ★32.9k
 - [remy/nodemon](https://github.com/remy/nodemon) — Monitor for any changes in your node.js application and automatically restart the server - perfect for development `JavaScript` ★26.7k
 - [vuejs/devtools-v6](https://github.com/vuejs/devtools-v6) — ⚙️ Browser devtools extension for debugging Vue.js applications. `TypeScript` ★24.6k
 - [winstonjs/winston](https://github.com/winstonjs/winston) — A logger for just about everything. `JavaScript` ★24.5k
-- [SBoudrias/Inquirer.js](https://github.com/SBoudrias/Inquirer.js) — A collection of common interactive command line user interfaces. `TypeScript` ★21.7k
-- [lowlighter/metrics](https://github.com/lowlighter/metrics) — 📊 An infographics generator with 30+ plugins and 300+ options to display stats about your GitHub account and render them as SVG, Markdown… `JavaScript` ★17.5k
+- [SBoudrias/Inquirer.js](https://github.com/SBoudrias/Inquirer.js) — A collection of common interactive command line user interfaces. `TypeScript` ★21.6k
+- [lowlighter/metrics](https://github.com/lowlighter/metrics) — 📊 An infographics generator with 30+ plugins and 300+ options to display stats about your GitHub account and render them as SVG, Markdown… `JavaScript` ★17.6k
 - [http-party/node-http-proxy](https://github.com/http-party/node-http-proxy) — A full-featured http proxy for node.js `JavaScript` ★14.1k
 - [openresty/lua-nginx-module](https://github.com/openresty/lua-nginx-module) — Embed the Power of Lua into NGINX HTTP servers `C` ★11.8k
 - [chimurai/http-proxy-middleware](https://github.com/chimurai/http-proxy-middleware) — :zap: The one-liner node.js http-proxy-middleware (httpxy) for connect, express, next.js and more `TypeScript` ★11.1k
@@ -905,7 +905,7 @@ Node/Java 服务端、ORM、微服务与全栈方案。对应原 List「⭐️�
 
 ### Node.js 服务端与 ORM
 
-- [nestjs/nest](https://github.com/nestjs/nest) — A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀 `TypeScript` ★77.2k
+- [nestjs/nest](https://github.com/nestjs/nest) — A progressive TypeScript framework for Node.js backends: from a small API in one file to efficient, scalable, enterprise-grade systems 🚀 `TypeScript` ★77.3k
 - [prisma/orm](https://github.com/prisma/orm) — The Prisma ORM: write your application in TypeScript with human-readable queries instead of SQL. Host your database on Prisma Postgres an… `TypeScript` ★47.8k
 - [trpc/trpc](https://github.com/trpc/trpc) — 🧙‍♀️  Move Fast and Break Nothing. End-to-end typesafe APIs made easy. `TypeScript` ★41k
 - [fastify/fastify](https://github.com/fastify/fastify) — Fast and low overhead web framework, for Node.js `JavaScript` ★37.5k
@@ -925,12 +925,12 @@ Node/Java 服务端、ORM、微服务与全栈方案。对应原 List「⭐️�
 ### Java / 其他后端
 
 - [ReactiveX/RxJava](https://github.com/ReactiveX/RxJava) — RxJava – Reactive Extensions for the JVM – a library for composing asynchronous and event-based programs using observable sequences for t… `Java` ★48.1k
-- [osiegmar/FastCSV](https://github.com/osiegmar/FastCSV) — Fast, lightweight, and RFC 4180 compliant CSV library for Java. Zero dependencies, ~90 KiB. Trusted by Apache NiFi, JUnit, and Neo4j. `Java` ★695
-- [Jabba-Team/jabba](https://github.com/Jabba-Team/jabba) — (cross-platform) Java Version Manager `Go` ★344
+- [osiegmar/FastCSV](https://github.com/osiegmar/FastCSV) — Fast, lightweight, and RFC 4180 compliant CSV library for Java. Zero dependencies, ~90 KiB. Trusted by Apache NiFi, JUnit, and Neo4j. `Java` ★696
+- [Jabba-Team/jabba](https://github.com/Jabba-Team/jabba) — (cross-platform) Java Version Manager `Go` ★345
 
 ### 全栈后台与低代码
 
-- [YunaiV/ruoyi-vue-pro](https://github.com/YunaiV/ruoyi-vue-pro) — 🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable… `Java` ★41k
+- [YunaiV/ruoyi-vue-pro](https://github.com/YunaiV/ruoyi-vue-pro) — 🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue & Element 实现的后台管理系统 + 微信小程序，支持 RBAC 动态权限、数据权限、SaaS 多租户、Flowable… `Java` ★41.1k
 - [yangzongzhuan/RuoYi-Vue3](https://github.com/yangzongzhuan/RuoYi-Vue3) — :tada: (RuoYi)官方仓库 基于SpringBoot，Spring Security，JWT，Vue3 & Vite、Element Plus 的前后端分离权限管理系统 `Vue` ★6.8k
 
 ## 📦 模板、后台与解决方案
@@ -939,7 +939,7 @@ Admin 模板、企业站与可落地的整套方案。对应原 List「模版社
 
 ### Admin 与后台模板
 
-- [PanJiaChen/vue-element-admin](https://github.com/PanJiaChen/vue-element-admin) — :tada: A magical vue admin                                                                https://panjiachen.github.io/vue-element-admin `Vue` ★90.1k
+- [PanJiaChen/vue-element-admin](https://github.com/PanJiaChen/vue-element-admin) — :tada: A magical vue admin                                                                https://panjiachen.github.io/vue-element-admin `Vue` ★90k
 - [akveo/ngx-admin](https://github.com/akveo/ngx-admin) — Customizable admin dashboard template based on Angular 10+ `TypeScript` ★25.7k
 - [lin-xin/vue-manage-system](https://github.com/lin-xin/vue-manage-system) — Vue3、Element Plus、typescript后台管理系统 `Vue` ★19.6k
 - [zxwk1998/vue-admin-better](https://github.com/zxwk1998/vue-admin-better) — 🎉 vue admin,vue3 admin,vue3.0 admin,vue后台管理,vue-admin,vue3.0-admin,admin,vue-admin,vue-element-admin,ant-design,vab admin pro,vab admin p… `Vue` ★18.9k
@@ -952,7 +952,7 @@ Admin 模板、企业站与可落地的整套方案。对应原 List「模版社
 
 ### 站点模板与脚手架方案
 
-- [realworld-apps/realworld](https://github.com/realworld-apps/realworld) — "The mother of all demo apps" — Exemplary fullstack Medium.com clone powered by React, Angular, Node, Django, and many more `TypeScript` ★84.4k
+- [realworld-apps/realworld](https://github.com/realworld-apps/realworld) — "The mother of all demo apps" — Exemplary fullstack Medium.com clone powered by React, Angular, Node, Django, and many more `TypeScript` ★84.5k
 - [Neveryu/official-website](https://github.com/Neveryu/official-website) — 基于Vue3构建的、静态的、企业级官网 `Vue` ★212
 
 ## 🧪 示例、Demo 与实验
@@ -974,14 +974,14 @@ Admin 模板、企业站与可落地的整套方案。对应原 List「模版社
 
 ### 未归类
 
-- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) — A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings `JavaScript` ★87.6k
-- [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/ `Python` ★73.5k
-- [hindsightai/hindsight](https://github.com/hindsightai/hindsight) — Hindsight: Agent Memory That Learns `Python` ★73.2k
-- [Niko1221/Strata](https://github.com/Niko1221/Strata) — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvi… `C++` ★63.4k
-- [JustVugg/colibri](https://github.com/JustVugg/colibri) — A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from… `C` ★56.4k
-- [jdx/mise](https://github.com/jdx/mise) — dev tools, env vars, task runner `Rust` ★37k
-- [heydamir/unslop](https://github.com/heydamir/unslop) — A Claude skill that turns vibecoded, AI-looking UI into a designed interface `JavaScript` ★30.2k
-- [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) — The plugin market inside DeepSeek Harness — browse, search, one-click install · DSH 可视化插件市场 `TypeScript` ★14.7k
+- [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) — A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings `JavaScript` ★89.3k
+- [hindsightai/hindsight](https://github.com/hindsightai/hindsight) — Hindsight: Agent Memory That Learns `Python` ★75.5k
+- [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) — "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/ `Python` ★75.1k
+- [Niko1221/Strata](https://github.com/Niko1221/Strata) — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvi… `C++` ★67.1k
+- [JustVugg/colibri](https://github.com/JustVugg/colibri) — A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from… `C` ★57.3k
+- [jdx/mise](https://github.com/jdx/mise) — dev tools, env vars, task runner `Rust` ★37.3k
+- [heydamir/unslop](https://github.com/heydamir/unslop) — A Claude skill that turns vibecoded, AI-looking UI into a designed interface `JavaScript` ★32.4k
+- [dsh-market/dsh-market](https://github.com/dsh-market/dsh-market) — The plugin market inside DeepSeek Harness — browse, search, one-click install · DSH 可视化插件市场 `TypeScript` ★15.2k
 - [sdkman/sdkman-cli](https://github.com/sdkman/sdkman-cli) — The SDKMAN! Command Line Interface `Shell` ★6.9k
 - [malaohu/MobaXterm-GenKey](https://github.com/malaohu/MobaXterm-GenKey) — 你懂的！ `HTML` ★1.4k
 - [ystyle/jvms](https://github.com/ystyle/jvms) — JDK Version Manager (JVMS) for Windows `Go` ★1k
@@ -991,7 +991,7 @@ Admin 模板、企业站与可落地的整套方案。对应原 List「模版社
 
 | 语言 | 数量 |
 |---|---:|
-| JavaScript | 260 |
+| JavaScript | 259 |
 | TypeScript | 173 |
 | 未知 | 39 |
 | Python | 34 |
@@ -1001,8 +1001,8 @@ Admin 模板、企业站与可落地的整套方案。对应原 List「模版社
 | Java | 20 |
 | Vue | 18 |
 | CSS | 14 |
+| Rust | 11 |
 | C++ | 10 |
-| Rust | 10 |
 | C | 6 |
 | C# | 6 |
 | Swift | 5 |
